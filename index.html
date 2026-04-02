@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevJobs | Find Your Career</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>DevJobs</h1>
+        <div class="filter-bar">
+            <input type="text" id="searchInput" placeholder="Search job titles...">
+            <select id="companyFilter">
+                <option value="all">All Companies</option>
+            </select>
+            <select id="roleFilter">
+                <option value="all">All Roles</option>
+                <option value="Frontend">Frontend</option>
+                <option value="Backend">Backend</option>
+                <option value="Fullstack">Fullstack</option>
+                <option value="Design">Design</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="job-list" id="jobContainer">
+            </section>
+
+        <aside class="saved-jobs">
+            <h2>Saved Jobs</h2>
+            <div id="savedContainer">
+                <p class="empty-msg">No jobs saved yet.</p>
+            </div>
+        </aside>
+    </main>
+
+    <script src="dist/app.js"></script>
+</body>
+</html>
